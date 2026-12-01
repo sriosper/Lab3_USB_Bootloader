@@ -19,7 +19,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 
-#define FAST_BLINK 0   /* 0 = slow blink (original firmware), 1 = fast blink (updated firmware) */
+#define FAST_BLINK 1   /* 0 = slow blink (original firmware), 1 = fast blink (updated firmware) */
 
 #if FAST_BLINK
 #define BLINK_DELAY_MS 100

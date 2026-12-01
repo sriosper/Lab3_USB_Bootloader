@@ -100,6 +100,7 @@ int main(void)
        the stack pointer using the application's initial MSP value, and
        branch to the application's reset handler at 0x08010000 - this does
        not require a completed firmware transfer first. */
+       bl_comm_poll();
   }
 }
 
