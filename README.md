@@ -7,7 +7,7 @@ After the bootloader is flashed once with the ST-LINK, every new application is 
 with a Python script over the board's USB virtual COM port, written into flash at `0x08010000`, and
 started by pressing the blue USER button.
 
-**Demo video:** TODO: YouTube link (Unlisted)
+**Demo video:** TODO: YouTube link (***Unlisted*** - Anatoly list here!!!)
 
 ## Team 11
 
