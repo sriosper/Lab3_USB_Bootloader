@@ -1,4 +1,4 @@
-# Project 3: USB Bootloader
+# Project 3: USB Bootloader 
 
 ECGR 4101/5101 Advanced Embedded Systems, Dr. Shu · NUCLEO-L496ZG-P
 
@@ -9,7 +9,7 @@ started by pressing the blue USER button.
 
 **Demo video:** TODO: YouTube link (Unlisted)
 
-## Team
+## Team 11
 
 | Member | Name | Student ID | Part |
 |---|---|---|---|
